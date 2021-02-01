@@ -1,3 +1,3 @@
-# https://github.com/Rocket-Eagle/Rocket-Eagle/wiki
-- https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Items
-- https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-1-Meeting-Notes
+- [Home](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki)
+- [Items](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Items)
+- [Sprint 1 Meeting Notes](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-1-Meeting-Notes)
