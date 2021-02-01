@@ -70,7 +70,7 @@ TODO:
 > * “To the death” (distance is score, no finish) (Screen size is shrinking, health bar is the number of collisions)
 
 * **How are the maps being made:**
-> * Circle maps???? (Requires laps)  
+* Circle maps???? (Requires laps)  
 > **Premade**  
 > > * Allows more creativity
 > > * Allows scaling (easier and harder)
