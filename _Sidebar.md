@@ -1,1 +1,2 @@
 Sidebar test
+other sidebar
