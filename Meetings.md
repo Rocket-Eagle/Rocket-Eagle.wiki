@@ -1,1 +1,1 @@
--[Sprint 1](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-1-Meeting-Notes)
+- [Sprint 1](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-1-Meeting-Notes)
