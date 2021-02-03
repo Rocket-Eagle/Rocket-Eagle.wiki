@@ -79,17 +79,17 @@ TODO:
 # Meeting 4 Minutes (Feb 1)
 TODO:
 *  Create a list of items that will be in the game
-> General Crate that gives (random) items
-> Gas can speed boost (temporary boost) (mushroom)
-> Oil drum (oil spill slows people down) (banana)
-> Teleporter (Very OP) (Blue Shell)
-> Missile (Exploding green shell)
-> Ghost Mode (turns off collision, still subject to item attacks)
-> Invulnerability (to items) 
+> * General Crate that gives (random) items
+> * Gas can speed boost (temporary boost) (mushroom)
+> * Oil drum (oil spill slows people down) (banana)
+> * Teleporter (Very OP) (Blue Shell)
+> * Missile (Exploding green shell)
+> * Ghost Mode (turns off collision, still subject to item attacks)
+> * Invulnerability (to items) 
 * Item Characteristics
-> Place items in ‘bad’ spots inorder to ensure more fairness
-> Possible ideas
-> Based on race position, items have different strengths
+> * Place items in ‘bad’ spots inorder to ensure more fairness
+> * Possible ideas
+> * Based on race position, items have different strengths
 * Put meeting minutes on the Wiki
 > Now caught up
 * Create readme.md (Description/project summary)
@@ -102,13 +102,13 @@ TODO:
 > David
 
 * To Do 
-> add languages, techniques to the to readme (DONE)
-> add description/ objective/ core features of the project to readme (DONE)
-> create high level user stories for the core features (DONE)
-> have issues under milestones (DONE)
-> create some sub user stories under the next milestone (DONE)
-> assign issues to group members
-> Create a powerpoint presentation/script a 10 min pitch
-> Add this meeting to the wiki (DONE)
+> * add languages, techniques to the to readme (DONE)
+> * add description/ objective/ core features of the project to readme (DONE)
+> * create high level user stories for the core features (DONE)
+> * have issues under milestones (DONE)
+> * create some sub user stories under the next milestone (DONE)
+> * assign issues to group members
+> * Create a powerpoint presentation/script a 10 min pitch
+> * Add this meeting to the wiki (DONE)
 
 
