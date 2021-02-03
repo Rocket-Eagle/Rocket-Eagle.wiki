@@ -7,8 +7,9 @@ To create a 2d, side-scroller game for Android devices. Players can join online 
 
 
 ## Main Features 
-- Be able to play the game from start to finish
-- Play on fun, pre-made courses
-- Get into a match with other players 
-- Interact with other players in the match (using items, player collision)
-- Unlock and equip skins using in game currency
+- Single player racing 
+- Course selection
+- Online multiplayer racing 
+- In game items 
+- In game currency
+- Customizable skins and sounds 
