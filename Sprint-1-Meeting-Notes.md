@@ -112,4 +112,79 @@ TODO:
 > * Add this meeting to the wiki (DONE)
 
 # Meeting 5 Minutes Feb 3
+* TODO:
+> * Create more user stories regarding:
+> > Artwork (Came up with where there would need to by artwork)
+> > Buttons
+> > Character
+> > Items
+> > Item animations
+> > Background
+> > pipes/collision material
+> * Sound design (Came up with where there would need to be sound)
+> > Loading screen
+> > Start of the game (3 2 1 countdown tune)
+> > Finish the game
+> > Pressing buttons in menu
+> > Ambient background music?
+> > SFX in game
+* Review milestone 1 work (github)
+
+* Formally Reviewed/Renamed Features to:
+> Procedurally generated course
+1. Single player racing
+2. Course Selection
+3. Ability to get into a match with another person 
+> We proposed changing this to: Multiplayer
+> Change was accepted and made
+4. Interact with other people in the game
+> We proposed changing this to: Items
+> Change was accepted and made
+5. Ingame Currency
+6. Customizable skins and sounds
+
+* Discussed how to handle artwork and sound design (user stories vs tasks)
+* Discussed breaking up skins/currency into 
+* Customization 
+> Skins
+> Sound and SFX
+
+* Currency
+> Get currency from finishing levels
+> Adding ads/in app purchases
+
+Created tasks for sprint 2 user stories (number relates to user story in repo):
+2.Get into the game  BB
+> Create 1 map 
+> Load map 
+> Load Menu
+> Game ending screen
+> Detect the end of a game
+> Spawn the player(s) into the game
+
+5.Move the player   
+> Add touch controls so tapping the screen changes the character’s height
+> Move the player forward so that they can reach the finish line
+> Have a movement penalty for colliding with objects 
+> Have a animation for such collisions 
+
+6.Speed boostDP
+> Make user’s speed increase as they get through a pipe
+> Make user’s speed decrease if they collide with a pipe
+
+4.See finish time DP
+Keep track of time 
+> Display time as the player goes 
+> Display final time once the race ends
+
+3.Change settings KM
+> Let users select the number of laps 
+> Change volume levels 
+
+28.Add sound 
+> Add background music
+> Add sound effect for when altitude of character changes 
+> Add sound effect for bumping into pipes
+> Add sound effect for acceleration 
+> Add race countdown effect 
 
