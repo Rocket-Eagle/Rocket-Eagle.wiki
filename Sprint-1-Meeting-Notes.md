@@ -128,7 +128,8 @@ TODO:
 > > Pressing buttons in menu
 > > Ambient background music?
 > > SFX in game
-* Review milestone 1 work (github)
+* Review milestone 1 work (github)  
+<br />
 
 * Formally Reviewed/Renamed Features to:
 > Procedurally generated course
