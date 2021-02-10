@@ -2,3 +2,4 @@
 - [Items](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Items)
 - [Meetings](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Meetings)
   - [Sprint 1](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-1-Meeting-Notes)
+  - [Sprint 2](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-2-Meeting-Notes)
