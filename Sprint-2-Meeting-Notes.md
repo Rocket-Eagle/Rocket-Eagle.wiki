@@ -40,3 +40,16 @@ Assigning tasks to people:
 * Discussed various things about what should be prevented. This was continued from the previous meeting.
 * Finished the slides for presenting. This included adding animations and sound effects
 * Discussed who would be presenting the meeting.
+
+# Feb 16 Meeting
+* Combining branches to see how Sprint 2 is going
+* Set up testing game on phone 
+* Assigned the rest of the issues for the sprint 
+* Plan second half of sprint  
+* Plan next meeting Saturday Feb 20th at 10:00am 
+    
+
+# Feb 20th Meeting
+* Discussed how the lap system would be implemented (is it teleporting the player back to the start or is it the same lap copied over X number of times)
+* Planned the next meetings (Monday 22 at 2pm and 24)
+* Merged what we have done so far into the dev branch so that 
