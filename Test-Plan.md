@@ -22,9 +22,9 @@ Change Log
 
 [**4. Resources & Environment Needs**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#4-resources-&-environment-needs)  
 [4.1 *Testing Tools*](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#41-testing-tools)  
-[4.2 *Testing Environment*](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#42-testing-environment)  
+[4.2 *Testing Environment*](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#42-test-environment)  
 
-[**5. Terms/Acronyms**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#5-terms/acronyms)
+[**5. Terms/Acronyms**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#5-termsacronyms)
 
 --------------------------------
 
