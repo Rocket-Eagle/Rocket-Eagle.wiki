@@ -1,0 +1,1 @@
+*This will be updated as we create our steps for manual testing in sprint 3*
