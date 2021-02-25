@@ -3,6 +3,7 @@
 - [Meetings](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Meetings)
   - [Sprint 1](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-1-Meeting-Notes)
   - [Sprint 2](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Sprint-2-Meeting-Notes)
+- [Design and Architecture](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Design-and-Architecture)
 - [Deliverables](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Deliverables)
   - [Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan)
   - [Manual Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/manual-test-plan)
