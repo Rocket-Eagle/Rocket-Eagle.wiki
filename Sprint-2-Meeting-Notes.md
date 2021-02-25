@@ -53,3 +53,22 @@ Assigning tasks to people:
 * Discussed how the lap system would be implemented (is it teleporting the player back to the start or is it the same lap copied over X number of times)
 * Planned the next meetings (Monday 22 at 2pm and 24)
 * Merged what we have done so far into the dev branch so that 
+
+
+# Feb 22nd Meeting
+* Finished connecting the menu system 
+* Looked into CI
+* Planned out goals for the next meeting  
+     - setup CI for project  
+     - write test plan  
+     - make sure sprint issues and milestones are closed once everything is added  
+     - add and assign tasks for the next sprint   
+
+
+# Feb 24th Meeting
+* Wrote test plan
+* Made diagrams
+* Continued attempting to set up CI (john died inside... a lot)
+* Planned goals for next meeting  
+      - add meeting notes from this milestone to the github
+      - make sure sprint issues and milestones are closed once everything is added 
