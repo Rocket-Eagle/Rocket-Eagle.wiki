@@ -20,7 +20,7 @@ Change Log
 
 [**3. Test Deliverables**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#3-test-deliverables)    
 
-[**4. Resources & Environment Needs**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#4-resource--environment-needs)
+[**4. Resources & Environment Needs**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#4-resource--environment-needs)  
 [4.1 *Testing Tools*](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#41-testing-tools)  
 [4.2 *Testing Environment*](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan#42-test-environment)  
 
