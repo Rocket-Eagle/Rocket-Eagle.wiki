@@ -81,7 +81,7 @@ We will be using an agile methodology for our testing. We chose this because
 * Acceptance tests will be written to verify that user stories are fully implemented
  
 ### **2.3 Test Completeness**
-* All Manual & Automated Test cases executed and pass
+* All Manual cases executed and pass
 * All open bugs are fixed or will be fixed in next release
 * Bugs are reported and a plan for when they will be fixed is created 
 
@@ -96,7 +96,9 @@ We will be using an agile methodology for our testing. We chose this because
 ### **4.1 Testing Tools**
 
 ### **4.2 Test Environment**  
-**Hardware Requirements**  
+**Hardware Requirements** 
+* 64-bit Windows 10
+ 
 **Software Requirements**
 * Unity 2020.2.2fl
 
