@@ -12,4 +12,4 @@ To create a 2d, side-scroller game for Android devices. Players can join online 
 - Online multiplayer racing 
 - In game items 
 - In game currency
-- Customizable skins and sounds 
+- Customizable skins
