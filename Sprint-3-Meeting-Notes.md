@@ -81,6 +81,6 @@
 * Kory is currently finishing up the maps
 * Britt worked on documentation/acceptance testing
 * Planning out the rest of the week
-* We are not going to add anymore features to the game, we are going to focus on getting what we have working and getting the tests finished
+> * We are not going to add anymore features to the game, we are going to focus on getting what we have working and getting the tests finished
 * Write acceptance tests for user stories 
-* Go through tests and make sure the acceptance tests pass for finished user stories
+> * Go through tests and make sure the acceptance tests pass for finished user stories
