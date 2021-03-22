@@ -89,7 +89,8 @@ We will be using an agile methodology for our testing. We chose this because
 
 ## *3 Test Deliverables*  
 [Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan)   
-[Manual Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/manual-test-plan)
+[Manual Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/manual-test-plan)  
+[Acceptance Tests](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Acceptance-Tests)
 --------------------------------
 
 ## *4 Resource & Environment Needs*  
