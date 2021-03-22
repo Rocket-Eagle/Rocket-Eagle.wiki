@@ -1,4 +1,12 @@
-## Test main menu functionality  
+# Table of contents
+[**Main Menu Tests**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Manual-Test-Plan##Test-Main-Menu-fuctionality)  
+[**Single Player Tests**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Manual-Test-Plan##Test-Single-Player-fuctionality)  
+[**Multiplayer Tests**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Manual-Test-Plan##Test-Multiplayer-Fuctionality)  
+[**Customization Tests**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Manual-Test-Plan##Test-Customization-Fuctionality)  
+[**Options Tests**](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Manual-Test-Plan##Test-Options-Fuctionality)  
+
+
+## Test Main Menu Functionality  
 > **Verify the main menu navigation works as expected**
 > > * Verify the main menu loads as expected 
 > > * Select single player 
@@ -19,7 +27,7 @@
 > > * Verify the main menu loads as expected 
 
 
-## Single player functionality
+## Test Single Player Functionality
 > **Verify Single Player Menu Navigation**
 > > * Verify the main menu is loaded as expected 
 > > * From main menu select single player 
@@ -51,8 +59,8 @@
 > > * Repeat for all the game maps
 
 
-## Multiplayer functionality 
-**Verify Multiplayer Navigation **
+## Test Multiplayer Functionality 
+> **Verify Multiplayer Navigation**
 > > * Verify the main menu is loaded as expected 
 > > * From the main menu select multiplayer 
 > > * Verify display name is shown as expected
@@ -67,7 +75,7 @@
 > > * Press join lobby button 
 > > * Verify the join button brings up the lobby screen
 
-**Verify Joining a Lobby**
+> **Verify Joining a Lobby**
 > > * From the main menu select multiplayer 
 > > * Create a display name 
 > > * Select Join Lobby 
@@ -76,7 +84,7 @@
 > > * Click join button 
 > > * Verify player can join and the lobby is correct
 
-**Verify Lobby System Consistency Between Players**
+> **Verify Lobby System Consistency Between Players**
 > > * Start 2-4 instances of the game 
 > > * From main menu select multiplayer for all instances 
 > > * Create display names for all instances 
@@ -89,7 +97,7 @@
 > > * Verify the start button is only visible for the host instance 
 > > * Verify the start button can be pressed when all players are ready
 
-**Verify Loading  a Lobby into a Game**
+> **Verify Loading a Lobby into a Game**
 > > * Start 2-4 instances of the game 
 > > * From main menu select multiplayer for all instances 
 > > * Create display names for all instances 
@@ -101,7 +109,7 @@
 > > * Verify all players in the lobby are loaded into the same map instance 
 > > * Verify all players have a visible character in the scene 
 
-**Verify Gameplay**
+> **Verify Gameplay**
 > > * Verify the countdown timer is displayed 
 > > * Verify players can all move their own character 
 > > * Verify players can only control one character 
@@ -116,8 +124,8 @@
 > > * Verify the total BirdCoin earned is displayed
 
 
-## Customization functionality 
-**Verify Customization Menu Navigation **
+## Test Customization Functionality 
+> **Verify Customization Menu Navigation**
 > > * Verify the main menu is loaded as expected 
 > > * From main menu select customization 
 > > * Verify customization is loaded as expected 
@@ -127,14 +135,14 @@
 > > * Verify select skins button shows up for owned skins and can be clicked 
 > > * Verify purchase skin button shows up for skins that are not owned and can be clicked 
 	
-**Verify Skin Purchasing**
+> **Verify Skin Purchasing**
 > > * From the main menu select customization 
 > > * Use arrows to display a skin not owned with a cost greater than the BirdCoin amount you have
 > > * Verify the skin cannot be purchased and the error message is displayed 
 > > * Use arrows to display a skin not owned with a cost less than the BirdCoin amount you have
 > > * Verify the skin can be purchased and the “purchase” button is replaced with a “select skin” button
 
-**Verify Skin Selection**
+> **Verify Skin Selection**
 > > * From the main menu select customization 
 > > * Select a different skin 
 > > * Go back to the main menu and select single player 
@@ -145,7 +153,7 @@
 > > * Select a map to play 
 > > * Verify the bird loaded in is the chosen skin
 
-**Verify Earning BirdCoin**
+> **Verify Earning BirdCoin**
 > > * From the main menu select customization 
 > > * Make note of the birdcoin amount 
 > > * Go back to the main menu and select single player 
@@ -156,13 +164,13 @@
 > > * Verify the birdcoin amount total is correct (old value + earned amount)
 
 
-## Options functionality 
-**Verify Navigation**
+## Test Options Functionality 
+> **Verify Navigation**
 > > * Verify main menu is loaded as expected 
 > > * From main menu select options 
 > > * Verify options is loaded as expected 
 
-**Verify Volume Control **
+> **Verify Volume Control**
 > > * From main menu select options 
 > > * In options lower the volume bar 
 > > * Press buttons to verify the sound is quieter  
