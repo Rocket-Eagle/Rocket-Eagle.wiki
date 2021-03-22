@@ -10,3 +10,4 @@
 - [Deliverables](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Deliverables)
   - [Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Test-Plan)
   - [Manual Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/manual-test-plan)
+  - [Acceptance Tests](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Acceptance-Tests)
