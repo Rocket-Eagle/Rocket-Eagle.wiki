@@ -120,8 +120,10 @@
 > > * Verify the lap count increments properly 
 > > * Verify the finish line is visible 
 > > * Verify the player can finish the game 
-> > * Verify the final time is displayed 
-> > * Verify the total BirdCoin earned is displayed
+> > * Verify all players are taken to end screen   
+> > * Verify all players are correctly told if they won or lost
+> > * Verify players can be taken to the next match
+> > * Verify players can end the server session by exiting on the finish screen 
 
 
 ## Test Customization Functionality 
