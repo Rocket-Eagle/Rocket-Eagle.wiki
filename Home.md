@@ -3,7 +3,7 @@
 
 
 ## Objectives
-To create a 2d, side-scroller game for Android devices. Players can join online matches and race against their friends!
+To create a 2d, side-scroller game. Players can join online matches and race against their friends!
 
 
 ## Main Features 
