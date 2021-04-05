@@ -52,6 +52,15 @@
 > > * Verify the player can replay the level 
 > > * Verify the player can return to the main menu 
 
+> **Verify Single Player Items**
+> > * Pick up an item crate
+> > * Verify a random item is shown in the UI
+> > * Use the item
+> > * Verify the item works properly
+> > * Verify the item properly affects player
+> > * Verify the item can no longer be used
+> > * Verify the item is no longer displayed in the player UI
+
 > **Verify Single Player Map Selection**
 > > * From the main menu select single player 
 > > * Choose a map to play 
@@ -125,6 +134,14 @@
 > > * Verify players can be taken to the next match
 > > * Verify players can end the server session by exiting on the finish screen 
 
+> **Verify MultiPlayer Items**
+> > * Pick up an item crate
+> > * Verify a random item is shown in the UI
+> > * Use the item
+> > * Verify the item works properly
+> > * Verify the item properly affects player
+> > * Verify the item can no longer be used
+> > * Verify the item is no longer displayed in the player UI
 
 ## Test Customization Functionality 
 > **Verify Customization Menu Navigation**
