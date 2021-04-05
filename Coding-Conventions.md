@@ -1,3 +1,6 @@
+[Oracle Java Code conventions](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
+
+
 
 - Pascalcase (Words are delimited by capital letters) for class names.
 - Camelcase (Words are delimited by capital letters, except the initial word) for methods and variables.
