@@ -14,3 +14,4 @@
   - [Manual Test Plan](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/manual-test-plan)
   - [Acceptance Tests](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Acceptance-Tests)
   - [Coding Conventions](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Coding-Conventions)
+- [Presentation](https://github.com/Rocket-Eagle/Rocket-Eagle/wiki/Video-Presentation)
